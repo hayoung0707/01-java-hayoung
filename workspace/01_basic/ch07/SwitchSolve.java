@@ -28,6 +28,13 @@ public class SwitchSolve {
         }
         result += "\n";
 
+        //switch expression 표현식으로 구현
+        switch (role){
+            case "ADMIN" -> result += "관리자권한";
+            case "USER" -> result += "일반 사용자";
+            default ->  result += "권한 없음.";
+        }
+
         switch (day){
             case "SUN":
             case "SAT":
@@ -44,6 +51,13 @@ public class SwitchSolve {
         }
         result += "\n";
 
+        //switch expression
+        switch (day){
+            case "SUN","SAT" -> result += "주말";
+            case "MON","TUE","WED","THU","FRI" -> result += "평일";
+            default -> result += "알 수 없음";
+        }
+
         switch (number){
             case 1:
                 result += "하나";
@@ -53,6 +67,14 @@ public class SwitchSolve {
                 break;
             default: result += "기타";
         }
+
+        //이것도 바꿔보자
+        result += switch (number){
+            case 1 -> "하나";
+            case 2 -> "둘";
+            default -> "기타";
+        };
+
         System.out.println(result);
     }
 }
