@@ -18,11 +18,11 @@ public class StarPyramidSolve {
             }
         }while (height > 10 || height <= 0);
 
-        for(int i = 1; i <= height;i++){
+        for(int i = 1; i <= height;i++){ //i가 0부터 시작이면 2*i-1 가 -1로 시작되므로 첫째 줄에 *출력 불가.
             for(int j = 0; j < height - i;j++){
                 System.out.print(" ");
             }
-            for(int k = 0; k < 2*i-1;k++){
+            for(int k = 0; k < 2 * i - 1;k++){ //*만 찍을 것임 홀수개만 찍히면 됨
                 System.out.print("*");
             }
             System.out.println();
